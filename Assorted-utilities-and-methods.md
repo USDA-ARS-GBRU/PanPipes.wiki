@@ -1,5 +1,3 @@
-# Assorted utilities and methods 
-
 ## Graph Viewing
 
 Content to be added
